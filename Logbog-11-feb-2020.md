@@ -7,7 +7,6 @@ Mødet sluttede: 17:00
 
 * Anders (larse19)
 * Christian (chmar19)
-* Otto (otlar19)
 * Patrick (pabas17)
 * Samuel(sanjr19)
 * Theis (thten19)
