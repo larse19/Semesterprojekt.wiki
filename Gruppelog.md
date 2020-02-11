@@ -1,3 +1,21 @@
+## Tirsdag- Projektarbejde
+**Dato:** 11/02-2020
+
+**Sted:** Ø20-508-1
+
+**Forberedelse:**  
+ 
+
+**Dagsorden:**  
+ Gennemlæsning af projektcase og udkast til projektforslag, samt første vejledermøde
+
+**Tilstede:**  Anders, Samuel, Theis, Patrick, Christian
+
+**Referat:**  
+ <text>
+
+
+***
 ## Tirsdag - Projektarbejde
 **Sted:** Gruppelokale
 
