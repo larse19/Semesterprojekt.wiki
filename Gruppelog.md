@@ -1,6 +1,8 @@
 ## Tirsdag - Projektarbejde
-**Sted:** 
+**Sted:** Gruppelokale
+
 **Dato:** 04/02-2020
+
 **Forberedelse:**  
   Gruppedannelse
 
