@@ -2,5 +2,3 @@
 * For dagen:
   * Godkendelse og feedback af projekforslag udkast
   * Færdiggørelse og aflevering af projektforslag
-* Forberedelse:
-  * 
