@@ -30,13 +30,13 @@ Husk altid Runes 3 punkter på hvert vejledermøde.
 * GSE (journal) skal laves som gruppe -> Kan tilføres til gruppekontrakten.
 
 ### Feedback på projektforslag
-* Skriv hvad vi vil arbejde med i ren tekst og ikke i punktopstilling, hvor det ikke er nok formuleret
+* Skriv hvad vi vil arbejde med i ren tekst og ikke i punktopstilling, hvor det ikke er nok formuleret.
 * “Snit projektforslaget lidt mere til” så vi har noget at lave use cases på.
 **F.eks fokusere lidt mere på brugervenlighed eller autocompletion bagefter, selve “opgaven” er løst. Altså man kan fremstille, søge, redigere. osv.
 * Problemanalysefasen er egentlig bare indledningen til inceptions-dokumentet.
 * Lav et mindre specifik og snerver  projektforslag, fordi det er for tidligt.
 * Det vi ikke skærer fra, forventes det at vi har med i analysearbejdet. Så tilpas scopet for projektet.
-* Uddyb problemstilling, og send til Rune inden ugen er omme (senest søndag middag)
+* Uddyb problemstilling, og send til Rune inden ugen er omme (senest søndag middag).
 
 ### Inceptions-fasen
 Problemanalysefasen er mere teknisk i dette projekt (ikke så meget vidensindsamling)
