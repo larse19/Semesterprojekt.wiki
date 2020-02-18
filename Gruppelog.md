@@ -1,4 +1,23 @@
-## Tirsdag- Projektarbejde
+***
+## Tirsdag - Projektarbejde
+**Sted:**
+Lokale: Ø29-508a-3
+
+**Dato:** 
+18/02-2020
+
+**Forberedelse:**
+
+
+**Dagsorden:**  
+Projektforslag
+
+**Tilstede:**
+Alle
+
+**Referat:**
+
+## Tirsdag - Projektarbejde
 **Dato:** 11/02-2020
 
 **Sted:** Ø20-508-1
