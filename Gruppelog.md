@@ -17,6 +17,35 @@ Alle
 
 **Referat:**
 
+### Generelt
+* Husk altid Runes 3 punkter på hvert vejledermøde.
+** Hvad har i lavet siden sidst?
+** Hvordan går det?
+** Hvad er planen til næste gang?
+
+### Feedback på gruppe- og vejlederaftaler
+* Der er en projektdag ud over tirsdag, husk den. (Gruppe kontrakten) f.eks i morgen onsdag 19/2.
+* Husk ikke at der kun er én “gatekeeper” der laver review på GitHub. (Altså en person har alt ansvar og magt)
+* Gruppekontrakt og vejlederaftale ellers godkendt.
+* GSE (journal) skal laves som gruppe -> Kan tilføres til gruppekontrakten.
+
+### Feedback på projektforslag
+* Skriv hvad vi vil arbejde med i ren tekst og ikke i punktopstilling, hvor det ikke er nok formuleret
+* “Snit projektforslaget lidt mere til” så vi har noget at lave use cases på.
+**F.eks fokusere lidt mere på brugervenlighed eller autocompletion bagefter, selve “opgaven” er løst. Altså man kan fremstille, søge, redigere. osv.
+* Problemanalysefasen er egentlig bare indledningen til inceptions-dokumentet.
+* Lav et mindre specifik og snerver  projektforslag, fordi det er for tidligt.
+* Det vi ikke skærer fra, forventes det at vi har med i analysearbejdet. Så tilpas scopet for projektet.
+* Uddyb problemstilling, og send til Rune inden ugen er omme (senest søndag middag)
+
+### Inceptions-fasen
+Problemanalysefasen er mere teknisk i dette projekt (ikke så meget vidensindsamling)
+Altså vi skal istedet bruge use-case modeller, domæneanalyse osv.
+
+### TV2 (3 marts - skal sendes i uge 9)
+* Spørgsmål til problemdomænet (domæne er det andre er gode til) 
+* F.eks “Er administrator en uden for organisationen TV2?”
+
 ***
 ## Tirsdag - Projektarbejde
 **Dato:** 11/02-2020
