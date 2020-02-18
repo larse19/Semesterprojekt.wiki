@@ -18,10 +18,10 @@ Alle
 **Referat:**
 
 ### Generelt
-* Husk altid Runes 3 punkter på hvert vejledermøde.
-** Hvad har i lavet siden sidst?
-** Hvordan går det?
-** Hvad er planen til næste gang?
+Husk altid Runes 3 punkter på hvert vejledermøde.
+* Hvad har i lavet siden sidst?
+* Hvordan går det?
+* Hvad er planen til næste gang?
 
 ### Feedback på gruppe- og vejlederaftaler
 * Der er en projektdag ud over tirsdag, husk den. (Gruppe kontrakten) f.eks i morgen onsdag 19/2.
