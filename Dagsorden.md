@@ -1,3 +1,12 @@
+## Tirsdag - 25/02-2020
+* For dagen:
+  * Hvordan går det?
+  * Hvad har vi lavet siden sidst?
+    * Projektforslag
+  * Gennemgang af inceptionsdokument indledning
+  * Hvad skal vi lave til næste gang?
+
+***
 ## Onsdag - 19/02-2020
 * For dagen:
   * Få skrevet skrevet problemstilling færdig
