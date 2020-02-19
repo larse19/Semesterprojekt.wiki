@@ -1,4 +1,24 @@
 ***
+## Onsdag - Projektarbejde
+**Sted:**
+Discord
+
+**Dato:** 
+19/02-2020
+
+**Forberedelse:**
+
+
+**Dagsorden:**  
+Projektforslag
+
+**Tilstede:**
+Alle
+
+**Referat:**  
+Vi har lavet projektforslaget færdig
+
+***
 ## Tirsdag - Projektarbejde
 **Sted:**
 Lokale: Ø29-508a-3
