@@ -1,5 +1,6 @@
 ## Onsdag - 26/02-2020
 * For dagen:
+  * Discord møde kl. 10
   * Udkast til kravspecifikation
     * Udarbejdelse af spørgsmål til TV2
   * Hvad skal vi lave til næste gang?
