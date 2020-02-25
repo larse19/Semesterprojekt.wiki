@@ -4,7 +4,7 @@
   * Hvad har vi lavet siden sidst?
     * Problem analyse
     * Problemformulering og afgrænsning
-  * Gennemgang spørgsmål til Tv2 og krav
+  * Gennemgang af spørgsmål til Tv2 og krav
   * Hvad skal vi lave til næste gang?
 
 ***
