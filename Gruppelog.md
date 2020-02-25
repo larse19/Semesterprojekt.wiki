@@ -1,4 +1,24 @@
 ***
+## Tirsdag- Projektarbejde
+**Sted:**
+Ø29-609-3
+
+**Dato:** 
+25/02-2020
+
+**Forberedelse:**
+
+
+**Dagsorden:**  
+Udarbejdelse af indledningen til incepetionsdokumentet
+
+**Tilstede:**
+Alle
+
+**Referat:**  
+Vi fik udarbejdet en problemanalyse, afgrænset den og lavet en problemformulering.
+
+***
 ## Onsdag - Projektarbejde
 **Sted:**
 Discord
