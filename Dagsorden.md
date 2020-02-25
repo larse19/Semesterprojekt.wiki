@@ -1,3 +1,13 @@
+## Onsdag - 26/02-2020
+* For dagen:
+  * Hvordan går det?
+  * Hvad har vi lavet siden sidst?
+    * Problem analyse
+    * Problemformulering og afgrænsning
+  * Gennemgang spørgsmål til Tv2 og krav
+  * Hvad skal vi lave til næste gang?
+
+***
 ## Tirsdag - 25/02-2020
 * For dagen:
   * Hvordan går det?
