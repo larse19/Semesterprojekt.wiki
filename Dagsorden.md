@@ -4,7 +4,8 @@
   * Hvad har vi lavet siden sidst?
     * Problem analyse
     * Problemformulering og afgrænsning
-  * Gennemgang af spørgsmål til Tv2 og krav
+  * Udkast til kravspecifikation
+    * Udarbejdelse af spørgsmål til TV2
   * Hvad skal vi lave til næste gang?
 
 ***
