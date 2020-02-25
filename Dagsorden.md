@@ -10,7 +10,7 @@
   * Hvordan går det?
   * Hvad har vi lavet siden sidst?
     * Projektforslag
-  * Gennemgang af inceptionsdokument indledning
+  * Færdiggørelse af indledning inceptionsdokument
   * Hvad skal vi lave til næste gang?
 
 ***
