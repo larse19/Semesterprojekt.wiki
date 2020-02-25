@@ -1,9 +1,5 @@
 ## Onsdag - 26/02-2020
 * For dagen:
-  * Hvordan går det?
-  * Hvad har vi lavet siden sidst?
-    * Problem analyse
-    * Problemformulering og afgrænsning
   * Udkast til kravspecifikation
     * Udarbejdelse af spørgsmål til TV2
   * Hvad skal vi lave til næste gang?
