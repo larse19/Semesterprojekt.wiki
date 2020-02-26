@@ -17,7 +17,7 @@ Spørgsmål til TV2
 Alle
 
 **Referat:**  
-
+Vi har arbejdet på vores inceptionsdokument, lavet kravspecifikation og spørgsmål til mødet med TV2.
 
 ***
 ## Tirsdag- Projektarbejde
