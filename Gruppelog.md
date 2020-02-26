@@ -10,7 +10,7 @@ Discord
 
 
 **Dagsorden:**  
-Udarbejdelse af kravspecifikation til incepetionsdokumentet
+Udarbejdelse af kravspecifikation til incepetionsdokumentet  
 Spørgsmål til TV2
 
 **Tilstede:**
