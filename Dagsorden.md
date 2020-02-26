@@ -1,3 +1,17 @@
+## Tirsdag - 03/03-2020
+* TV2 møde:
+  * Spørgsmål:  https://docs.google.com/document/d/1qNQjVQuCJNsc8Eu0A23o-BkVH4yZTagtH_TtZv99vQM/edit#
+* Vejledermøde:
+  * Hvordan går det?
+  * Hvad har vi lavet siden sidst?
+    * Indledning til inceptionsdokument
+    * Udkast til kravspecifikation
+  * Spørgsmål:
+    * Hvad menes der med "afgrænsning og krav skal være begrundet i forretningsanalysen"?
+    * Hvad er forskellen mellem afgrænsning i indledningen og i kravspecifikationen?
+  * Hvad skal vi lave til næste gang?
+
+***
 ## Onsdag - 26/02-2020
 * For dagen:
   * Discord møde kl. 10
