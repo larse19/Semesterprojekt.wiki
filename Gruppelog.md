@@ -1,4 +1,25 @@
 ***
+## Onsdag- Projektarbejde
+**Sted:**
+Discord
+
+**Dato:** 
+26/02-2020
+
+**Forberedelse:**
+
+
+**Dagsorden:**  
+Udarbejdelse af kravspecifikation til incepetionsdokumentet
+Spørgsmål til TV2
+
+**Tilstede:**
+Alle
+
+**Referat:**  
+
+
+***
 ## Tirsdag- Projektarbejde
 **Sted:**
 Ø29-609-3
