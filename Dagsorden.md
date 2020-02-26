@@ -6,6 +6,7 @@
   * Hvad har vi lavet siden sidst?
     * Indledning til inceptionsdokument
     * Udkast til kravspecifikation
+    * Link: https://docs.google.com/document/d/1X8ZRUFNSysPNGOVXnTCIQ86c_pYjLmaTQmbRHrZTRsA/edit?usp=sharing
   * Spørgsmål:
     * Hvad menes der med "afgrænsning og krav skal være begrundet i forretningsanalysen"?
     * Hvad er forskellen mellem afgrænsning i indledningen og i kravspecifikationen?
