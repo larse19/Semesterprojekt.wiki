@@ -1,3 +1,34 @@
+## Tirsdag- Projektarbejde
+**Sted:**
+SDU
+
+**Dato:** 
+03/03-2020
+
+**Forberedelse:**
+
+
+**Dagsorden:**  
+Spørgesession ved TV2 
+Vejledermøde med hurtigt feedback på inceptionsdokumentet 
+
+**Tilstede:**
+Alle
+
+**Referat:**  
+Vi har haft spørgesession med Emil fra TV2
+
+Vi må afgrænse inden for forskellige områder, hvis det ikke er rentabelt ifølge forretningsanalysen. Vi afdækker med vores forretningsanalyse hvad vi vil udarbejde. “Det skal være begrundet ud fra hvad vi lærer fra vores forretningsanalyse.”
+To former for afgrænsninger, først rammer for projektet, bagefter fokusområdet. Det er en øvelse for at lave nogle fokuspunkter.
+
+Systemadministratoren skal kunne det samme som producenterne og seerne, kan evt. visualiseres med arv i brugsmønsterdiagrammet.
+
+### Opgaver til næste vejledermøde
+Udkast til Domain-model skal laves til tirsdag i næste uge, så vi har noget at snakke om inden postersessionen.
+Hold fokus på prioritering og risikostyring og hav evt. et udkast med til på næste vejledermøde næste tirsdag.
+Vi mødes over Discord fredag for at udarbejde dette.
+
+
 ***
 ## Onsdag- Projektarbejde
 **Sted:**
