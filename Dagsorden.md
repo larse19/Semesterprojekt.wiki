@@ -1,3 +1,18 @@
+## Tirsdag - 10/3-2020
+* For dagen:
+  * Færdiggør (så vidt som muligt):
+    * Brugsmønstermodel - Anders
+    * Domænemodel - Patrick
+    * Kritiske risici - Theis
+    * Prioritering - Otto
+    * Faglig vidensgrundlag - Samuel
+* Vejledermøde:
+  * Hvordan går det?
+  * Hvad har vi lavet siden sidst?
+    * Massere af inception
+  * Hvad skal vi lave til næste gang?
+
+***
 ## Tirsdag - 03/03-2020
 * TV2 møde:
   * Spørgsmål:  https://docs.google.com/document/d/1qNQjVQuCJNsc8Eu0A23o-BkVH4yZTagtH_TtZv99vQM/edit#
