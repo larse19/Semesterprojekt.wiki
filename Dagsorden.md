@@ -6,6 +6,7 @@
     * Kritiske risici - Theis
     * Prioritering - Otto
     * Faglig vidensgrundlag - Samuel
+    * Metoder i elaborationsfasen - Lind
 * Vejledermøde:
   * Hvordan går det?
   * Hvad har vi lavet siden sidst?
