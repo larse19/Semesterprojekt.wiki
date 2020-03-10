@@ -1,3 +1,12 @@
+## Fredag - 13/3-2020
+* For dagen:
+  * Færdiggør (så vidt som muligt):
+    * Brugsmønstermodel - Anders
+    * Kritiske risici - Theis og Patrick
+    * Prioritering - Otto
+    * Faglig vidensgrundlag - Samuel
+    * Metoder i elaborationsfasen - Lind og Anders
+
 ## Tirsdag - 10/3-2020
 * For dagen:
   * Færdiggør (så vidt som muligt):
