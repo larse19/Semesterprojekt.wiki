@@ -3,6 +3,76 @@
 SDU
 
 **Dato:** 
+10/03-2020
+
+**Forberedelse:**
+
+
+**Dagsorden:**  
+Færdiggør (så vidt som muligt):
+Brugsmønstermodel - Anders
+Domænemodel - Patrick
+Kritiske risici - Theis
+Prioritering - Otto
+Faglig vidensgrundlag - Samuel
+Metoder i elaborationsfasen - Lind
+
+15.45 har vi vejledermøde med Rune.
+
+**Tilstede:**
+Alle
+
+**Referat:**  
+Ryk rundt på brugsmønsterdiagrammet for at formindske pilene og gøre det mere klart for læseseren.
+
+Domain er en grafisk illustration af virkeligheden men den skal ikke med i inceptionsdokumentet. (Den er fra den gamle skole så derfor udfaset).
+* Inkludér den på posteren
+
+Fremtidige modeller for projektet:
+* Analysemodel
+* Klassediagram
+
+Udviklingen i projektet skal prioriteres ud fra risici. Det er f.eks. en kritisk risici at brugeroplevelse er dårlig.
+Der skal altså laves en liste over trusler for projektet og lave en Moscow, og på den måde skal vi finde ud af hvad der er vigtigst og hvad vi skal arbejde på.
+* Hvad er de største risici for hvor projekt? Kan vi sørge for en optimal brugeroplevelse? Kan vi finde ud af at lave presicion search?
+* Hvad er risikoen hvis vi fejler (serverity)? Hvad er sandsynligheden? 
+
+Risici og prioritering skal hjælpe med at finde ud af vores arbejdsliste (fremgangsmåde) for projektet. 
+Start gerne med det svære, for det er gerne det vigtigste.
+
+*Husk at indføre en trelags arkitektur i projektet.* 
+
+Postersession skal indeholde:
+
+Kort beskrivelse af vores fokusområde
+Brugsmønsterdiagram
+Domain
+Risiki
+Prioritering
+Tidsplan
+Hvis mere plads, så prop relevante ting fra ind fra inceptionsdokumentet.
+
+(Scrum egner sig ikke pisse godt til uddannelsesinstitutioner ifølge Rune.)
+
+Metodeafsnit
+*GitHub
+*Scrum
+*UP
+
+Skriv hvordan har vi tænkt os at arbejde med disse metoder.
+
+
+### Opgaver til næste vejledermøde
+
+Udarbejde poster
+Færdiggørelse af inceptionsdokument
+
+
+## Tirsdag- Projektarbejde
+**Sted:**
+SDU
+
+**Dato:** 
 03/03-2020
 
 **Forberedelse:**
