@@ -55,9 +55,10 @@ Hvis mere plads, så prop relevante ting fra ind fra inceptionsdokumentet.
 (Scrum egner sig ikke pisse godt til uddannelsesinstitutioner ifølge Rune.)
 
 Metodeafsnit
-*GitHub
-*Scrum
-*UP
+
+* GitHub
+* Scrum
+* UP
 
 Skriv hvordan har vi tænkt os at arbejde med disse metoder.
 
