@@ -1,3 +1,16 @@
+### Tirsdag - 10/3-2020
+* Hvordan går det?
+* Hvad har vi lavet siden sidst?
+  * Inceptionsdokument
+  * Påbegyndt analysefase
+    * Klassediagram
+*Hvad skal vi lave til næste gang?
+  * Hvornår skal vi have scrum undervisning?
+
+Dagsorden for dagens gruppemøde
+* Elabortaionsfase iteration 1 påbegyndelse
+
+***
 ## Fredag - 13/3-2020
 * For dagen:
   * Færdiggør (så vidt som muligt):
