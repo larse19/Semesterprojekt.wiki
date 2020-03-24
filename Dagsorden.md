@@ -1,4 +1,26 @@
-### Tirsdag - 10/3-2020
+### Fredag - 27/3 -2020
+På dagen:
+* Færdiggørelse af analysefasen
+* Planlægning af 1. sprint
+  * Prioritering
+* Hvordan samarbejder vi på 1 databse?
+* Hvordan bruger vi scrum?
+  * Rolleindeling
+
+Forberedelse:
+* Klassediagram - Anders
+* Klassebeskrivelser
+* Sekvensdiagram
+  * Oprette program
+  * Tilføje medvirkende til program
+  * Oprette nye brugere
+  * Tildele brugere roller
+  * Søg på et program
+  * Se alle der har medvirket i program
+  * Tilføje individer til databasen
+* Kontrakt
+
+### Tirsdag - 24/3-2020
 * Hvordan går det?
 * Hvad har vi lavet siden sidst?
   * Inceptionsdokument
