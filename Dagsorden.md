@@ -6,19 +6,18 @@ På dagen:
 * Hvordan samarbejder vi på 1 databse?
 * Hvordan bruger vi scrum?
   * Rolleindeling
+    * Scrum master - Theis
+    * Product owner - Anders
 
 Forberedelse:
 * Klassediagram - Anders
-* Klassebeskrivelser
-* Sekvensdiagram
-  * Oprette program
-  * Tilføje medvirkende til program
-  * Oprette nye brugere
-  * Tildele brugere roller
-  * Søg på et program
-  * Se alle der har medvirket i program
-  * Tilføje individer til databasen
-* Kontrakt
+* Klassebeskrivelser - Theis
+* Sekvensdiagram og kontrakt
+  * Oprette program - Samuel og Otto
+  * Tilføje medvirkende til program - Lind og Pabas
+  * Oprette nye brugere - Samuel og Otto
+  * Søg på et program - Theis og Anders
+  * Tilføje individer til databasen - Lind og Pabas
 
 ### Tirsdag - 24/3-2020
 * Hvordan går det?
