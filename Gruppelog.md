@@ -1,5 +1,53 @@
 ## Tirsdag- Projektarbejde
 **Sted:**
+Hjemme - Discord
+
+**Dato:**
+31/03-2020
+
+**Forberedelse:**
+
+**Dagsorden:**
+Lav spørgsmål til TV2 og hjælp andre med at forbedre deres.
+
+Runes møde var rykket frem til 15:30 på Discord.
+
+**Tilstede**
+Alle
+
+**Referat:**
+Det er fint at starte på at programmere, hvis vi bare prototyper lidt her i starten. Specielt på de ting vi mener er høj prioritets elementer af systemet. 
+
+Begynd muligvis at få startet på UI for, så man har et sted at arbejde ud fra.
+
+Gå videre fra sekvensdiagrammer.
+
+Muligvis udnytte flere klasser (repositories) til at håndtere forskellige informationer fra databasen, i stedet for en ‘gudeklasse’ til alt.
+
+Have consistent naming af klasser. 
+
+Programmering i påskeferien er god ting :)))
+
+Alle skal være med til at lave produckt backlog og sprint backlog. 
+
+Muligheder for database server hosting:
+Amazon
+ElephantSQL https://www.elephantsql.com/
+
+Feedback fra inceptionsdokument:
+Det er et godt inceptionsdokument.
+Ikke exceptionelt, er en smule tyndt på nogle områder. Rune er dog tilfreds. Problemformuleringen fortæller ikke rigtig præcist hvad vi gerne vil arbejde med. 
+Meget let forretningsanalyse, kunne godt være længere og have sagt noget mere. 
+Aktørmodellen er nærmest overflødig, da den ikke rigtig tilføjer noget værdi til dokumentet. 
+Kritiske risici er også tyndt. 
+Prioritering er svær at flette sammen med de kritiske risici og MoSCoW for at begrunde vores prioritering. Et skema kunne muligvis godt have været godt her. 
+
+Vi kan godt maile til Rune i ferien, hvis vi har spørgsmål eller skrive til ham om tirsdagen. Ingen reelt discord møde som normalt dog.
+
+Ikke nødvendigvis par programmere, men muligvis have nogle makkere i teams der kan spare med hinanden omkring nogle eventuelle problemer man kan komme ud for. 
+
+## Tirsdag- Projektarbejde
+**Sted:**
 SDU
 
 **Dato:** 
