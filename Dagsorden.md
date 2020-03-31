@@ -1,3 +1,14 @@
+### Fredag - 3/4 -2020
+På dage:
+* Start på Scrum artefakter til første sprint
+  * Herunder product backlog, sprint mål, sprint backlog.
+* Inddeling af programmerings opgaver i løbet af påsken
+  * Herunder prototyper til forskellige funktioner samt et skelet vi kan starte på
+  * Et fungerende IntelliJ projekt alle har adgang til over GitHub
+    * Muligvis teste noget tilgang til databaser
+Forberedelse:
+* Læs Scrum PP igennem og sæt sig ind i Scrum frameworket
+
 ### Fredag - 27/3 -2020
 På dagen:
 * Færdiggørelse af analysefasen
