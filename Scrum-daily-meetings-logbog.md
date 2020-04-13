@@ -1,1 +1,19 @@
-Helo
+##Mandag - Scrum møde
+**Sted:**
+Hjemme - Discord
+
+**Dato:**
+13-04-2020
+
+**Dagsorden**
+Gennemgå prototype udvikling fra ferien.
+
+**Theis**
+Basic GUI lavet, men mangler at implementeres.
+
+**Anders**
+Tilføjet tabeller til databasen og tilføjet programmer som kan testes med. Her også tilføjet klasser der laver objekter af tabel informationerne. 
+
+**Anders og Samuel**
+Lavet sammenkobling med ElepahntSQL og IntelliJ.
+
