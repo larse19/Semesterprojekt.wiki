@@ -1,5 +1,17 @@
+### Tirsdag 14/4-2020
+Vejledermøde:
+* Hvordan går det?
+* Hvad har vi lavet siden sidst?
+  * Oprettet database
+  * Begyndt at implementere læsning og oprettelse af program
+  * Udkast til GUI
+* Hvad skal vi lave til næste gang?
+  * Hvad skal være færdigt til 1. aflevering?
+  * Udkast til rapport
+
+***
 ### Fredag - 3/4 -2020
-På dage:
+På dagen:
 * Start på Scrum artefakter til første sprint
   * Herunder product backlog, sprint mål, sprint backlog.
 * Inddeling af programmerings opgaver i løbet af påsken
