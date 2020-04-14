@@ -3,6 +3,45 @@
 Hjemme - Discord
 
 **Dato:**
+14/04-2020
+
+**Forberedelse:**
+Det meste af Sprint backlog 1. og ER-diagram
+
+**Dagsorden:**
+Sprint backlog 1.
+
+**Referat:**
+Vejledermøde 14. april 2020
+
+Hvad har vi lavet siden sidst?
+ER: Fortrækker EER-diagram. Romberne, skal være mere klart. Hvis vi er i tvivl, skal vi gå til Jakob i DM.  Vi skal være i stand til at sætte os godt ind i ER- diagrammet nu hvor vi har valgt at lave et. Sørg for at det er ordentlig. Associative entity i EER. 
+
+Nu på tirsdag bliver demo for Rune, om hvordan det er gået for 1. iteration. Artifacter, hvad har vi opnået og lavet. Refleksion over 1. itereation, som skal tages videre til 2. itereration.
+
+Kode og rapport skal afleveres (ikke d. 20 april) men i slutningen af uge 17. Fredag uge 17.
+
+Der skal også lave en analyse og design del. Rent produktionsmål. Det er en del af projektet, som understøtter at det er det rigtige, og at det understøtter vores viden.
+
+Metode, vidensgrundlag, indledning må gerne tages med fra inceptionsdokumentet. Det skal sættes ind i rapporten med mulige ændringer. Indledningen hviler på inceptionsdokumentet, det samme med det andre dele, som indeholder andre ligheder.
+
+Tallene skal gå ned ad, kasserne i systemet er placeret forkert.
+
+3 lags arkitektur
+Interfaces skal være separat. Vi kan have en mappe hvor der er interfaces, hvor alle lag kan depende på dem. Der må aldrig være forbindelses op ad i arkitekturen, kun ned ad. Dependencies peger altid nedad, hvis noget skal kendes til noget skal det bo nedenunder.
+
+Dependencies reversion principle SOLID
+
+Vi skal arbejde på ER til design delen, arbejde på analyse og design til rapporten.
+
+På tirsdag d. 20 holder vi projektseminar. Rune kommer med flere informationer senere.
+
+
+## Tirsdag- Projektarbejde
+**Sted:**
+Hjemme - Discord
+
+**Dato:**
 31/03-2020
 
 **Forberedelse:**
