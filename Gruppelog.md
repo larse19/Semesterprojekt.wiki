@@ -34,7 +34,7 @@ Dependencies reversion principle SOLID
 
 Vi skal arbejde på ER til design delen, arbejde på analyse og design til rapporten.
 
-På tirsdag d. 20 holder vi projektseminar. Rune kommer med flere informationer senere.
+På tirsdag d. 21 holder vi projektseminar. Rune kommer med flere informationer senere.
 
 
 ## Tirsdag- Projektarbejde
