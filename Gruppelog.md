@@ -3,6 +3,28 @@
 Hjemme - Discord
 
 **Dato:**
+21/04-2020
+
+**Dagsorden:**
+Poster Session
+
+**Referat:**
+Ser fint ud, skal nok finpudses. Fuldendt, færdig testet version, mindrebrugsmønstrer der bliver efter implementeret. Er der blevet gjort nogen tanker ifht hvad vi forventer at kunne nå ifht sprintlog 
+Backlog nået, det jo positivt. Hvordan ser vi vejen videre? Vi har ikke lavet specifik backlog til næste sprint, vi er begyndt at se på styling ifht CSS. Ser 2. iteration overkommelig ud? Ja, det synes vi.
+Start doing – stop doing – continue doing. Problemer vi har pt? Hvorfor har vi dem? Hvad skal vi finde ud af.
+Hvordan har vi oplevet arbejdet med analyse & design? Meget opdelt, men fint. 
+Rune tror vi vil blive glad for når sprinten afslutter at vi holder en retrospektive. Han tror vi vil blive glad for at have dem i rå tekst form, så rapporten holdes nærværende.
+Vi skal have estimeret rigeligt tid til CCS & Styling.
+Næste vejledermøde foregår på sædvanligt format. 
+Der er general følelse af at vi har nogenlunde styr på tingene. 
+Reference liste – autocomplete er hentet fra ”abc…..” Nævn open source-licens.
+
+
+## Tirsdag- Projektarbejde
+**Sted:**
+Hjemme - Discord
+
+**Dato:**
 14/04-2020
 
 **Forberedelse:**
