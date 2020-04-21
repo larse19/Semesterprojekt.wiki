@@ -1,3 +1,11 @@
+### Onsdag 21/4-2020
+Dagsorden:
+* Sprint 1 retrospektiv
+* Sprint 2 Backlog
+* Færdiggør iteration 1 kode
+* Skriv design og analyse dele ind i rapporten
+* Deadline for design konkurrencen: Magnus Tagmus vs. Dennis Kennis
+
 ### Tirsdag 14/4-2020
 Vejledermøde:
 * Hvordan går det?
