@@ -2,7 +2,20 @@
 **Sted:**
 Hjemme - Discord
 
+**Dato:**
+22-04-2020
 
+**Stop doing:**
+Møder på bedre tidspunkter. 
+
+**Start doing:**
+Skrive mere rapport løbende.
+Have noget klar til "daily" scrum møde, eller indvende før at man ikke har tid til ens del.
+
+**Continue doing:**
+Arbejde fokuseret og effektivt.
+Holde det gode humør i gruppen.
+Blive på uddannelsen :).
 
 ##Mandag - Scrum møde
 **Sted:**
