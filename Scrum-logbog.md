@@ -1,3 +1,9 @@
+##Sprint 1 Retrospektive
+**Sted:**
+Hjemme - Discord
+
+
+
 ##Mandag - Scrum møde
 **Sted:**
 Hjemme - Discord
