@@ -11,6 +11,15 @@ Dagsorden:
   * Bestemt os om en styling
 * Hvad skal vi lave til næste gang?
 
+### Fredag 24-04-2020
+Dagsorden:
+1. iteration del af rapport:
+* Anders - Afsnit 10 - Design (klassediagrammer og ER)
+* Theis - Afsnit 7 - Brug af scrum i iteraion 1
+* Samuel - Afsnit 5 - Indledning
+* Otto - Afsnit 6 - Fagligt Vidensgrundlag
+* Lind - Afsnit 8 - Krav
+
 ### Onsdag 21-4-2020
 Dagsorden:
 * Sprint 1 retrospektiv
