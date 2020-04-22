@@ -17,7 +17,7 @@ Arbejde fokuseret og effektivt.
 Holde det gode humør i gruppen.
 Blive på uddannelsen :).
 
-###Mandag - Scrum møde
+### Mandag - Scrum møde
 **Sted:**
 Hjemme - Discord
 
