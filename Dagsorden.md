@@ -1,7 +1,15 @@
-### Tirsdag 28-04-2020 
+### Tirsdag 28-04-2020
 Dagsorden:
 * Design fremlæggelse af Magnus Tagmus vs. Dennis Kennis 💯 
 * Påbegynd design og implementering af 2. iteration
+
+**Vejledermøde:**
+
+Hvordan går det?
+Hvad har vi lavet siden sidst?
+Sprint 2 backlog
+Bestemt os om en styling
+Hvad skal vi lave til næste gang?
 
 ### Onsdag 21-4-2020
 Dagsorden:
