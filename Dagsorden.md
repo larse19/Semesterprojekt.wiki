@@ -3,7 +3,7 @@ Dagsorden:
 * Design fremlæggelse af Magnus Tagmus vs. Dennis Kennis 💯 
 * Påbegynd design og implementering af 2. iteration
 
-**Vejledermøde:
+**Vejledermøde:**
 
 Hvordan går det?
 Hvad har vi lavet siden sidst?
