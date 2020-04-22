@@ -5,11 +5,11 @@ Dagsorden:
 
 **Vejledermøde:**
 
-Hvordan går det?
-Hvad har vi lavet siden sidst?
-Sprint 2 backlog
-Bestemt os om en styling
-Hvad skal vi lave til næste gang?
+Hvordan går det?.
+Hvad har vi lavet siden sidst?.
+Sprint 2 backlog.
+Bestemt os om en styling.
+Hvad skal vi lave til næste gang?.
 
 ### Onsdag 21-4-2020
 Dagsorden:
