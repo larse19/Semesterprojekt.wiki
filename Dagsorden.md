@@ -1,3 +1,9 @@
+### Fredag 1-04-2020
+Klok 16.
+Dagsorden:
+* Scrum meeting
+* Afsnit til feedback fra Rune
+
 ### Tirsdag 28-04-2020
 Dagsorden:
 * Design fremlæggelse af Magnus Tagmus vs. Dennis Kennis 💯 
