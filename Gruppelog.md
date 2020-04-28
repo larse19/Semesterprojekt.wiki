@@ -1,3 +1,30 @@
+## Tirsdag - Vejledermøde
+** Sted: **
+Hjemme - Discord
+
+**Dato:**
+28/04-2020
+
+**Dagsorden:**
+Analyse og design, vejledermøde
+
+**Referat:**
+Tirsdag 28/3-2020
+Hvad har vi lavet siden sidst:
+Design klassediagram:
+Referencer mellem klasser på tværs af lag
+Evt. Pakker i pakker (pakke med alle klasse i domain, der omhandler søgning, f.eks)
+
+Dato for aflevering: Kode og rapport skal begge afleveres 29/05. Sprint 2 afsluttes 15/05.
+Kode skulle helst være færdig d. 15. Hængepartier kan godt laves efter, men de 2 uger efter d. 15. skal primært være rapport.
+
+Omfang af rapport: 35-50 sider
+
+Feedback fra iteration 1:
+Vi skal mere specifikke i hvilken del af rapporten, vi vil have feedback på. Det kan være evt. ændringer, eller ting vi er i tvivl om. 
+
+***
+
 ## Tirsdag- Projektarbejde
 **Sted:**
 Hjemme - Discord
