@@ -1,4 +1,4 @@
-### Fredag 1-04-2020
+### Fredag 1-05-2020
 Klok 16.
 Dagsorden:
 * Scrum meeting
