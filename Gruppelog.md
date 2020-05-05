@@ -3,6 +3,44 @@
 Hjemme - Discord
 
 **Dato:**
+05/05-2020
+
+**Dagsorden:**
+Afsnit til feedback fra Rune, vejledermøde
+
+**Referat:**
+Feedback på rapport:
+Afgrænsningen i indledningen: 
+Passe på med at komme til at lyde postulerende (ikke alt for galt i afgrænsningen, men stadig) 
+Lidt for brede generaliseringer, mangler kildeangivelser.
+De ting vi afgrænser, underbygge med et længere svar – eller lade være med at gå direkte i mod det case udbyderen har bedt om (er op til os selv). 
+Skær notifikationer fra, få lavet så vores business case belyser det ikke er centralt for projektet, så er det fint. 
+Ellers er det fint skåret fra.
+Tænk over at vi ikke risikerer at lave design beslutninger i en afgrænsning. Skal kun skære ting fra, skal ikke beskrive hvordan ting bliver løst.
+
+Design afsnit:
+Punkt 10.1 vi forklarer ikke argumenterne for det. Det er rigtigt, men vi skal begrunde det ordentligt. 
+
+3-lagsarkitektur – hvad styrker er der i det? Grundlaget for vores valg. Få det til at lyde velovervejet (fake it to you make it ;)) Det er et krav til projektet, så derfor lægger vores design sig op ad dette, but why?
+
+Database afsnit er fint, husk at have begrundelse med.
+Opdeling af iterationer – fint, således man kan se fremgang.
+Resume af vores steps undervejs, men igen begrundelse.
+Ræsonnement af vores designbeslutninger er VIGTIGT.
+
+Overall:
+Fin struktur umiddelbart.
+Fraråde decideret viderudvikling af kode efter d.15 – hvad er benefit for ændringen? Hvis demo er fint. Spar tiden evt. og brug den på noget andet og bedre.
+Vurdering af vores applikation, vi har valgt at gøre sådan her pga. 
+Hvad giver værdi, hvad giver ikke værdi for vores projekt?
+
+***
+
+## Tirsdag - Vejledermøde
+** Sted: **
+Hjemme - Discord
+
+**Dato:**
 28/04-2020
 
 **Dagsorden:**
