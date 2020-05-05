@@ -1,3 +1,8 @@
+### Torsdag 7-05-2020
+Klok 12.
+Dagsorden:
+* Scrum meeting
+
 ### Mandag 4-05-2020
 Klok 12.
 Dagsorden:
