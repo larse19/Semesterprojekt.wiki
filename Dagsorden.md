@@ -2,6 +2,8 @@
 Klok 12.
 Dagsorden:
 * Scrum meeting
+Spørgsmål til næste gang muligvis:
+For at ændre på vores business case i rapporten, må vi godt benytte en af vores OL TA'er direkte som den "nye" til den endelige rapport?
 
 ### Mandag 4-05-2020
 Klok 12.
