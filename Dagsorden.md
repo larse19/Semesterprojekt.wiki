@@ -1,3 +1,9 @@
+### Torsdag 14-05-2020
+Klok 12.
+Dagsorden:
+* The last scrum
+* Rapport skrivning til weekenden
+
 ### Torsdag 7-05-2020
 Klok 12.
 Dagsorden:
