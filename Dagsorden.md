@@ -1,3 +1,8 @@
+### Torsdag 16-05-2020
+Klok 15.
+Dagsorden:
+* Meld tilbage på messenger omkring hvilken del af rapporten Rune skal give feedback på
+
 ### Torsdag 14-05-2020
 Klok 12.
 Dagsorden:
