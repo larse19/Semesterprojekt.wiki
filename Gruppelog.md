@@ -3,6 +3,32 @@
 Hjemme - Discord
 
 **Dato:**
+19/05-2020
+
+**Dagsorden:**
+Afsnit til feedback fra Rune, vejledermøde
+
+**Referat:**
+Feedback på rapport:
+“Det vi skriver er fint”
+Klassediagrammet: Vi skal have en figur der viser noget
+Det er fint at have en analysemodel
+Starten på analysen virker meget kort, der mangler lidt fyld ved verb noun. Tror rune mener at der mangler en rød tråd gennem analyseafsnittet.
+Det er vigtigt at få demonstreret for læsere at det har vi styr på og alt er præsenteret for læsere, så der ikke er tvivl om noget som helst. 
+Det er vigtigt at vi har figurer, der understøtter teksten vi skriver. F.eks. for iteration 1 og 2. hvordan vi kom frem.
+
+Sidste vejledermøde næste gang. Sidste gang vi kan få feedback på rapport. vi skal være præcise på hvad vi vil have feedback på.
+
+Vi skal være opmærksom på UI design, ikke begrunde så meget i rapporten, måske i process.
+
+Finde ud af video afl. gennem Lone. Dato: 15. Juni 2020.
+
+
+## Tirsdag - Vejledermøde
+** Sted: **
+Hjemme - Discord
+
+**Dato:**
 05/05-2020
 
 **Dagsorden:**
