@@ -1,3 +1,18 @@
+### Onsdag 27-05-2020
+Klok 12.
+Dagsorden:
+* Rapport samles sammen og alt afleveres
+
+### Tirsdag 26-05-2020
+Klok 10.
+Dagsorden:
+* Kommentarer i koden
+* Sidste dele i rapporten skal fikses
+
+### Lørdag 23-05-2020
+Klok 16.
+Rapport dele skal være skrevet, og de der gerne vil have feedback skal skrive det så Rune kan give feedback tirsdag.
+
 ### Torsdag 16-05-2020
 Klok 15.
 Dagsorden:
