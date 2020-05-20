@@ -13,7 +13,7 @@ Dagsorden:
 Klok 16.
 Rapport dele skal være skrevet, og de der gerne vil have feedback skal skrive det så Rune kan give feedback tirsdag.
 
-### Torsdag 16-05-2020
+### Torsdag 21-05-2020
 Klok 15.
 Dagsorden:
 * Meld tilbage på messenger omkring hvilken del af rapporten Rune skal give feedback på
