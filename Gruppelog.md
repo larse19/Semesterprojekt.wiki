@@ -1,4 +1,35 @@
 ## Tirsdag - Vejledermøde
+**Dato**
+26/5-2020
+
+**Referat**
+Afsnit 7: metoder og planlægning
+Der skal omstruktureres lidt, da vi har blandet elaboration og kontruktion sammen
+alt teori skal op i vidensgrundlag
+Sammenspil afsnit skal være mere “hvad gør vi” end “hvad gør man”
+Forkort afsnittet, hvis vi mangler sideplads.
+Ikke reflektere over hvordan vi arbejdede, men beskrive hvordan vi gør
+
+Design database:
+Vi beskriver ikke hvorfor databasen er som den er
+Tankerne bag osv.
+Det er teknisk set rigtigt det der står, men der kunne godt være mere beskrivelse af vores valg
+Billeder af create statements er ikke så vigtige, men de hjælper fint med at bryde teksten op.
+Måske for basic
+Hvordan overholder vi referentiel integritet?
+Update_user_role:
+Den fejler, hvis man ændrer en producer til administrator
+Vi åbner os for spørgsmål om vores datamodel, ved at vise denne procedure
+
+Design sprint:
+Når vi bruger et begreb, skal vi være sikker på at vi kender dem (singleton pattern)
+Det med trafik lyder opdigtet
+Reducerer ikke trafikken, sender bare al trafik gennem samme kanal.
+Det sikrer mere, at der kun bliver skrevet og læst én ting af gangen.
+
+***
+
+## Tirsdag - Vejledermøde
 ** Sted: **
 Hjemme - Discord
 
